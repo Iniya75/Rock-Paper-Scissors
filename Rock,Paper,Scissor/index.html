@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Rock Paper Scissors | Game</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <main class="container">
+    <h1 class="heading">Rock Paper Scissors</h1>
+    <p class="subtitle">Play against the computer</p>
+
+    <section class="choices">
+      <button class="choice" data-move="rock">
+        <img src="img/rock-emoji.png" alt="Rock">
+      </button>
+      <button class="choice" data-move="paper">
+        <img src="img/paper-emoji.png" alt="Paper">
+      </button>
+      <button class="choice" data-move="scissors">
+        <img src="img/scissors-emoji.png" alt="Scissors">
+      </button>
+    </section>
+
+    <section class="status">
+      <p id="result">Make your move</p>
+      <p id="moves"></p>
+    </section>
+
+    <section class="scoreboard">
+      <span id="wins">Wins: 0</span>
+      <span id="losses">Losses: 0</span>
+      <span id="ties">Ties: 0</span>
+    </section>
+
+    <button class="reset-btn">Reset Game</button>
+
+    
+    <hr>
+    <footer class="page-footer">
+  <p >© Developed by <strong>Iniya N</strong></p>
+  <span class="footer-line"></span>
+</footer>
+
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
